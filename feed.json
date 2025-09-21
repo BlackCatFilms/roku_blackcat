@@ -1,0 +1,14 @@
+{
+  "videos": [
+    {
+      "title": "Video 1 - Demo",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "thumbnail": "https://via.placeholder.com/300x200.png?text=Video+1"
+    },
+    {
+      "title": "Video 2 - Ejemplo",
+      "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+      "thumbnail": "https://via.placeholder.com/300x200.png?text=Video+2"
+    }
+  ]
+}
